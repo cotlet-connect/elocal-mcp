@@ -110,7 +110,7 @@ These are real jobs eLocal users asked about. Cotlet lets ChatGPT, Claude or any
 
 #### Can AI make sure I answer every eLocal lead and call back the ones I missed?
 
-Partly. Cotlet does not place calls itself. With Cotlet, ChatGPT or Claude reads yesterday's calls and web leads in your signed-in eLocal Advertiser Portal, lists the ones nobody answered and drafts a callback note for each. Nothing is sent until you say yes.
+Partly. Cotlet does not place calls itself. With Cotlet, an automation checks your signed-in eLocal Advertiser Portal every morning in the cloud, finds yesterday's calls and web leads nobody answered and drafts a callback note for each. You make the calls. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List yesterday's eLocal calls and web leads that nobody answered and draft a callback note for each. Send nothing yet."
 
