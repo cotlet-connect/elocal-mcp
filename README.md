@@ -118,7 +118,7 @@ As an API endpoint: Yes. Save the missed lead list as an endpoint in Cotlet and 
 
 #### Can AI find eLocal calls to dispute?
 
-Partly. eLocal's help centre lets you dispute calls that do not qualify. With Cotlet, your agent reads this week's calls in your signed-in Advertiser Portal and lists the ones under 30 seconds, for the wrong service or outside your area. The dispute itself stays with you.
+Yes. eLocal's help centre lets you dispute calls that do not qualify. With Cotlet, your agent reads this week's calls in your signed-in Advertiser Portal and lists the ones under 30 seconds, for the wrong service or outside your area. An automation can run it every Monday in the cloud. The dispute itself stays with you.
 
 Ask your agent: "Find calls under 30 seconds, wrong service or outside my area this week in eLocal and list them for a dispute with the reason for each."
 
